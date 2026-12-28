@@ -18,14 +18,7 @@ O [Silakka54](https://github.com/Squalius-cephalus/silakka54) é um projeto de t
 Os mapas representam as posições físicas da esquerda para a direita, sem reproduzir exatamente o escalonamento do teclado. A barra vertical central separa as metades. Nas teclas de dupla função, a primeira indicação corresponde ao toque e a segunda a segurar. A metade direita está espelhada em relação à ordem interna da matriz no arquivo Vial. As legendas de símbolos assumem **US ANSI** como fonte de entrada do sistema; ABNT2, outras fontes e remapeadores podem produzir caracteres ou atalhos diferentes. Cmd corresponde a GUI no QMK (Super/Windows em outros sistemas).
 
 ### Layer 0 — Base
-
-```text
-`           1           2           3           4           5            │  6           7           8           9           0           \
-Tab         Q           W           E           R           T            │  Y           U           I           O           P           Backspace
-Esc/Ctrl    A           S           D           F           G            │  H           J           K           L           ;           '
-Hyper       Z           X           C           V           B            │  N           M           ,           .           /           Shift
-                                    Alt         Cmd         Space/L1     │  Space/L2    Enter/Shift Ctrl
-```
+![Layer 0](img/layer-0.png)
 
 - Esc ao tocar, Ctrl esquerdo ao segurar (posição tradicional do Caps Lock).
 - Hyper no canto inferior esquerdo: Ctrl + Alt/Option + Shift + GUI/Cmd juntos, para atalhos configurados no sistema. Não envia uma letra.
@@ -35,13 +28,7 @@ Hyper       Z           X           C           V           B            │  N 
 
 ### Layer 1 — Símbolos e funções
 
-```text
-`           F1          F2          F3          F4          F5           │  F6          F7          F8          F9          F10         F11
-▽           !           @           #           $           %            │  |           {           }           [           ]           F12
-▽           ~           _           -           +           =            │  :           (           )           <           >           ▽
-▽           `           ^           &           *           \            │  ;           '           "           /           ?           ▽
-                                    ▽           ▽           ▽            │  ▽           ▽           ▽
-```
+![Layer 1](img/layer-1.png)
 
 Segure **Space/L1** com o polegar esquerdo. A fileira numérica concentra F1–F11; F12 fica na posição do Backspace.
 
@@ -60,13 +47,7 @@ Referências para memorização (a posição é a tecla visível no Layer 0):
 
 ### Layer 2 — Navegação, mídia e atalhos
 
-```text
-▽           Cmd+⇧+1     Cmd+⇧+2     Cmd+⇧+3     Cmd+⇧+4     Cmd+⇧+5      │  ▽           ▽           ▽           ▽           ▽           ▽
-Caps        ▽           ▽           ▽           ▽           ▽            │  PgUp        Cmd+←       ↑           Cmd+→       ▽           Delete
-▽           Ctrl        Alt         Cmd         Shift       ▽            │  PgDn        ←           ↓           →           ▽           Vol+
-▽           ▽           ▽           ▽           ▽           ▽            │  Cmd+[       Cmd+]       Retroceder  Play/Pause  Avançar     Vol−
-                                    ▽           ▽           ▽            │  ▽           ▽           ▽
-```
+![Layer 2](img/layer-2.png)
 
 Segure **Space/L2** com o polegar direito.
 
